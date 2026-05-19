@@ -1,0 +1,218 @@
+/* ================= SECTION WRAPPER ================= */
+.pb-section {
+  padding: 40px 60px;
+  background: transparent;
+}
+
+/* ================= HEADER ================= */
+.pb-heading {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* ================= GRID ================= */
+.pb-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* ================= CARD ================= */
+.pb-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.pb-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ================= IMAGE BOX ================= */
+.pb-img-box {
+  position: relative;
+}
+
+.pb-img-box img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* ================= BADGE ================= */
+.pb-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* ================= RATING ================= */
+.pb-rating {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: #444;  
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* ================= CONTENT ================= */
+.pb-content {
+  padding: 14px;
+  text-align: center;
+}
+
+/* TITLE */
+.pb-title {
+  color: #222;              /* black / dark */
+  text-decoration: none;    /* underline hata */
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.pb-title:hover {
+  color: #2e7d32;           /* green hover */
+}
+
+/* TAG */
+.pb-tag {
+  font-size: 12px;
+  color: #2e7d32;
+  margin: 0 auto 6px auto; 
+  background: #e8f5e9;
+  padding: 4px 10px;            /* 👈 space around text */
+  border-radius: 20px;          /* 👈 pill / round shape */
+  font-weight: 500;
+  width: fit-content; 
+  
+}
+
+/* PRICE */
+.pb-price {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.pb-old {
+  text-decoration: line-through;
+  font-size: 13px;
+  color: #999;
+  margin-left: 8px;
+}
+
+/* ================= BUTTON ================= */
+.pb-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2e7d32;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pb-btn:hover {
+  background: #1b5e20;
+}
+
+/* ================= VIEW MORE ================= */
+.pb-view-more {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.pb-view-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #2e7d32;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.pb-view-btn:hover {
+  background: #1b5e20;
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .pb-section {
+    padding: 25px 15px;
+  }
+
+  .pb-heading {
+    font-size: 28px;
+  }
+
+  /* 🔥 SLIDER ENABLE */
+  .pb-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 16px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 12px;
+  }
+
+  .pb-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 🔥 IMPORTANT FIX (better width) */
+  .pb-card {
+    flex: 0 0 75%;
+    scroll-snap-align: start;
+  }
+
+  .pb-img-box img {
+    height: 210px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+  .pb-heading {
+    font-size: 24px;
+  }
+
+  .pb-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 14px;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+  }
+
+  .pb-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 🔥 SLIGHTLY BIGGER CARD (fix small feel) */
+  .pb-card {
+    flex: 0 0 82%;
+  }
+
+  .pb-img-box img {
+    height: 200px;
+  }
+}

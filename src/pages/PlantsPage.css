@@ -1,0 +1,200 @@
+
+/* PAGE */
+.plants-page {
+  padding: 30px 60px 40px;
+  background: transparent;
+}
+
+/* HEADER */
+.plants-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.breadcrumb {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.breadcrumb a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb span {
+  color: #333;
+}
+.plants-heading {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1b5e20;
+}
+
+.plants-subtext {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+}
+
+/* GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* CARD */
+.product-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.product-img {
+  position: relative;
+}
+
+.product-img img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+.pb-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+
+/* RATING */
+.rating-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(255,255,255,0.9);
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 20px;
+  color:#444;
+}
+.product-title {
+  color: #222;              /* black / dark */
+  text-decoration: none;    /* underline hata */
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.product-title:hover {
+  color: #2e7d32;           /* green hover */
+}
+
+
+/* CONTENT */
+.product-info {
+  padding: 14px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.pb-tag {
+  font-size: 12px;
+  color: #2e7d32;
+  margin: 0 auto 6px auto; 
+  background: #e8f5e9;
+  padding: 4px 10px;            /* 👈 space around text */
+  border-radius: 20px;          /* 👈 pill / round shape */
+  font-weight: 500;
+  width: fit-content; 
+  
+}
+
+
+/* PRICE */
+.price {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.price span {
+  text-decoration: line-through;
+  font-size: 13px;
+  color: #999;
+  margin-left: 8px;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2e7d32, #1b5e20);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plants-page {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

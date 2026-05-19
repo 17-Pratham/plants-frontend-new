@@ -1,0 +1,150 @@
+/* ================= GLOBAL ================= */
+
+/* Root variables */
+:root {
+  --bg-main: #f6f8f5;
+  --bg-soft: #eef3ec;
+  --bg-card: #ffffff;
+
+  --primary: #2e7d32;
+  --secondary: #66bb6a;
+
+  --text-dark: #1b1b1b;
+  --text-light: #555;
+
+  --border-soft: #e0e5df;
+
+  /* Glass effect */
+  --glass: rgba(255, 255, 255, 0.55);
+  --glass-strong: rgba(255, 255, 255, 0.75);
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --shadow-strong: 0 20px 60px rgba(0, 0, 0, 0.12);
+  --header-height: 100px;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scroll (nice UX) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-main);
+  color: var(--text-dark);
+
+  position: relative;
+  z-index: 0;
+
+  overflow-x: hidden;
+  padding-top: 0;
+}
+
+/* 🔥 Background plant (optimized for responsiveness) */
+body::after {
+  content: "";
+  position: fixed;
+
+  top: 60%;
+  right: -20%;
+
+  transform: translateY(-50%) rotate(-20deg) skewY(5deg);
+
+  width: 900px;
+  height: 900px;
+
+  background: url("/images/hero/monstera.png") no-repeat;
+  background-size: contain;
+  background-position: center;
+
+  opacity: 0.05;
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Sections layering fix */
+section,
+.why-section,
+.pb-section,
+.promo-section,
+.blog-section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.5px;
+}
+
+/* Images responsive 🔥 */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container (reuse everywhere) */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+main {
+  padding-top: var(--header-height);
+}
+
+/* 🔥 RESPONSIVE BREAKPOINTS */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  body::after {
+    width: 600px;
+    height: 600px;
+    right: -25%;
+    opacity: 0.04;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  /* body {
+    padding-top: 0;
+  } */
+
+  body::after {
+    width: 400px;
+    height: 400px;
+    right: -30%;
+    opacity: 0.03;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  body::after {
+    display: none; /* 🔥 remove heavy bg on small screens */
+  }
+}

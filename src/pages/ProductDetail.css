@@ -1,0 +1,689 @@
+/* ===== PAGE ===== */
+.pd-page {
+  padding: 30px 80px;
+  background: transparent;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== BREADCRUMB ===== */
+.pd-breadcrumb {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.pd-breadcrumb a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===== MAIN GRID ===== */
+.pd-main {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* ===== LEFT IMAGE ===== */
+.pd-left img {
+  width: 100%;
+  border-radius: 20px;
+  background: #f8f8f8;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.pd-left img:hover {
+  transform: scale(1.02);
+}
+
+/* ===== RIGHT SECTION ===== */
+.pd-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ===== TITLE ===== */
+.pd-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ===== RATING ===== */
+/* ===== RATING WRAPPER ===== */
+.pd-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* STAR BASE */
+.star {
+  font-size: 24px;
+}
+
+/* FULL STAR */
+.star.full {
+  color: #f4b400;
+}
+
+/* HALF STAR */
+.star.half {
+  background: linear-gradient(90deg, #f4b400 50%, #ddd 50%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* EMPTY STAR */
+.star.empty {
+  color: #ddd;
+}
+
+/* NUMBER */
+.rating-number {
+  margin-left: 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== PRICE ===== */
+/* ===== WRAPPER ===== */
+.pd-price-wrap {
+  margin-top: 5px;
+}
+
+/* MAIN ROW */
+.pd-price-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BIG PRICE */
+.pd-price {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* DISCOUNT */
+.pd-discount {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* MRP LINE */
+.pd-mrp {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* OLD PRICE */
+.pd-old {
+  text-decoration: line-through;
+  color: #d32f2f;
+  margin: 0 5px;
+}
+/* ===== DESCRIPTION ===== */
+.pd-short-desc {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== TAG ===== */
+/* ===== WRAPPER ===== */
+.pd-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ===== COMMON CHIP STYLE ===== */
+.pd-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== TAG ===== */
+.pd-chip.tag {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 16px;
+}
+
+/* ===== STOCK (IN STOCK) ===== */
+.pd-chip.stock {
+  background: #e3f2fd;
+  color: #1976d2;
+  font-size: 16px;
+}
+
+/* ===== OUT OF STOCK ===== */
+.pd-chip.stock.out {
+  background: #fdecea;
+  color: #d32f2f;
+}
+
+/* ===== INLINE INFO ===== */
+/* ===== DELIVERY LINE ===== */
+.pd-delivery-line {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #222;
+}
+
+/* LABEL (BOLD) */
+.delivery-label {
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+/* DATE */
+.delivery-date {
+  font-weight: 400;
+  color: #333;
+}
+
+/* ===== ACTIONS ===== */
+.pd-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+
+}
+
+/* ===== QTY BOX ===== */
+.pd-qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 48px;
+  background: #fff;
+}
+
+.pd-qty button {
+  border: none;
+  background: transparent;
+  padding: 0 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pd-qty button:hover {
+  background: #f5f5f5;
+}
+
+.pd-qty span {
+  padding: 0 16px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.pd-actions .btn {
+  flex: 1;                  /* 👈 full width le */
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2e7d32, #43a047);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pd-actions .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(46,125,50,0.3);
+}
+
+/* ===== BUY NOW ===== */
+.pd-buy {
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: #0b3d2e;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.pd-buy:hover {
+  background: #07291f;
+  transform: translateY(-2px);
+}
+
+/* ===== ABOUT BOX ===== */
+/* ===== ABOUT SECTION ===== */
+.pd-about-box {
+  margin-top: 30px;
+  padding: 0;
+  background: transparent;
+}
+
+/* HEADING */
+.pd-about-box h4 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+/* LIST */
+.pd-about {
+  padding-left: 20px;
+  margin: 0;
+}
+
+/* EACH POINT */
+.pd-about li {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* BULLET STYLE (clean like image) */
+.pd-about li::marker {
+  font-size: 14px;
+  color: #111;
+}
+
+/* OPTIONAL: highlight first word bold (like image style) */
+.pd-about li strong {
+  font-weight: 600;
+}
+
+/* ===== CARE BOX ===== */
+/* ===== SPEC SECTION CLEAN ===== */
+.pd-care-box {
+  margin-top: 30px;
+  background: transparent;
+  padding: 0;
+}
+
+/* ROW DIVIDER */
+.pd-care-box details {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* REMOVE DEFAULT ARROW */
+.pd-care-box summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.pd-care-box summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ===== MAIN ROW ===== */
+.spec-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+/* LEFT SIDE */
+.spec-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ICON */
+.spec-icon {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+/* TEXT */
+.spec-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #222;
+}
+
+.spec-sub {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* RIGHT ARROW */
+.spec-arrow::after {
+  content: "⌄";
+  font-size: 18px;
+  color: #777;
+  transition: 0.3s;
+}
+
+/* ROTATE ON OPEN */
+details[open] .spec-arrow::after {
+  transform: rotate(180deg);
+}
+
+/* CONTENT */
+.pd-care-box details p {
+  padding: 0 0 15px 34px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+/* ===== RETURN SECTION WRAPPER ===== */
+.pd-extra-clean {
+  margin-top: 20px;
+}
+
+/* ===== MAIN BANNER ===== */
+.return-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-radius: 14px;
+
+  background: linear-gradient(90deg, #dff5e3, #f4ecd8);
+  border: 1px solid #e3e3e3;
+
+  font-size: 16px;
+  font-weight: 600;
+  color: #1b5e20;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* TEXT */
+.return-text {
+  flex: 1;
+}
+
+/* ICON RIGHT */
+.return-icon {
+  font-size: 26px;
+  margin-left: 15px;
+}
+
+/* INCLUDED ITEMS (OPTIONAL BELOW) */
+.included-items {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== RELATED ===== */
+.pd-related {
+  margin-top: 80px;
+}
+
+.pd-related h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: 600;
+}
+/* ===== FAQ SECTION ===== */
+.pd-faq {
+  margin-top: 50px;
+}
+
+/* TITLE */
+.faq-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* LIST */
+.faq-list {
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* ITEM */
+.faq-item {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* REMOVE LAST BORDER */
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+/* SUMMARY ROW */
+.faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  color: #222;
+}
+
+/* REMOVE DEFAULT ARROW */
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* HOVER */
+.faq-item summary:hover {
+  background: #fafafa;
+}
+
+/* RIGHT ICON */
+.faq-icon::after {
+  content: "⌄";
+  font-size: 18px;
+  color: #666;
+  transition: 0.3s;
+}
+
+/* ROTATE WHEN OPEN */
+.faq-item[open] .faq-icon::after {
+  transform: rotate(180deg);
+}
+
+/* ANSWER */
+.faq-item p {
+  padding: 0 20px 15px 20px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== GRID ===== */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* ===== CARD ===== */
+.related-card {
+  text-decoration: none;
+  color: inherit;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.related-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== IMAGE ===== */
+.related-img {
+  position: relative;
+}
+
+.related-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #2e7d32;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* RATING */
+.rating-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(255,255,255,0.9);
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* ===== INFO ===== */
+.pb-content {
+  padding: 14px;
+  text-align: center;
+}
+
+.pb-title {
+  color: #222;              /* black / dark */
+  text-decoration: none;    /* underline hata */
+  font-weight: 600;
+  font-size: 16px;
+  margin: 0 auto 6px auto; 
+}
+
+.pb-title:hover {
+  color: #2e7d32;           /* green hover */
+}
+
+/* TAG */
+.pb-tag {
+  font-size: 12px;
+  color: #2e7d32;
+  margin: 0 auto 6px auto; 
+  background: #e8f5e9;
+  padding: 4px 10px;            /* 👈 space around text */
+  border-radius: 20px;          /* 👈 pill / round shape */
+  font-weight: 500;
+  width: fit-content; 
+  
+}
+
+.pb-price {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 auto 6px auto; 
+  color: #111;
+  
+}
+
+.pb-old {
+  text-decoration: line-through;
+  font-size: 13px;
+  color: #999;
+  margin-left: 8px;
+}
+
+.related-info button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2e7d32;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* ===== TRUST STRIP ===== */
+.pd-trust-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ITEM */
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ICON (CIRCLE STYLE) */
+.trust-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f2f2f2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+}
+
+/* TEXT */
+.trust-item p {
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+}
+
+/* OPTIONAL DIVIDER */
+.trust-item:not(:last-child) {
+  border-right: 1px solid #eee;
+}
+/* remove default link styling */
+.trust-item {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* hover effect (future ready) */
+.trust-item:hover {
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+
+/* cursor pointer for UX */
+.trust-item {
+  cursor: pointer;
+}

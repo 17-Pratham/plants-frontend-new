@@ -1,0 +1,136 @@
+/* ===== SECTION ===== */
+.promo-section {
+  padding: 25px 60px;
+}
+
+/* ===== GRID (DESKTOP) ===== */
+.promo-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* ===== CARD ===== */
+.promo-card {
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.promo-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== IMAGE BOX ===== */
+.promo-img-box {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+/* IMAGE */
+.promo-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+/* OVERLAY */
+.promo-img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent 60%);
+  z-index: 1;
+  transition: 0.4s;
+}
+
+/* TITLE */
+.promo-title {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  z-index: 2;
+  font-family: "Playfair Display", serif;
+}
+
+/* TEXT */
+.promo-text {
+  margin-top: 12px;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+  color: #1b5e20;
+  text-align: center;
+}
+
+/* HOVER */
+.promo-card:hover img {
+  transform: scale(1.08);
+}
+
+.promo-card:hover .promo-img-box::after {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent 60%);
+}
+
+/* ===== RESPONSIVE TABLET ===== */
+@media (max-width: 1024px) {
+  .promo-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== MOBILE (HORIZONTAL SLIDER) ===== */
+@media (max-width: 600px) {
+  .promo-section {
+    padding: 20px 12px;
+  }
+
+  .promo-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 14px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .promo-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 🔥 CARD FIX */
+  .promo-card {
+    min-width: 220px;   /* ❌ % hata diya → fixed width */
+    max-width: 220px;
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+
+  /* 🔥 IMAGE BOX FIX */
+  .promo-img-box {
+    aspect-ratio: 3/4;   /* maintain ratio */
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .promo-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* 🔥 no stretch */
+  }
+
+  /* 🔥 TEXT FIX */
+  .promo-title {
+    font-size: 14px;
+  }
+
+  .promo-text {
+    font-size: 13px;
+  }
+}

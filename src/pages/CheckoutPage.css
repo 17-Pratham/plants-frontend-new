@@ -1,0 +1,259 @@
+.checkout-page {
+  padding: 40px 60px;
+}
+
+.checkout-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* LEFT */
+.checkout-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* RIGHT */
+.checkout-right {
+  position: sticky;
+  top: 120px;
+}
+
+.summary-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* PRODUCTS */
+.summary-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.summary-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.summary-item strong {
+  margin-left: auto;
+}
+
+/* COUPON */
+.coupon-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.coupon-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.coupon-box button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.discount-text {
+  color: green;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* TOTAL */
+.summary-total {
+  margin-top: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.summary-total div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.total {
+  font-weight: 700;
+}
+
+/* BUTTON */
+.place-order-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2e7d32, #1b5e20);
+  color: white;
+}
+
+/* TRUST COMPACT */
+.trust-section {
+  margin-top: 20px;
+}
+
+.trust-section h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.trust-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.trust-item span {
+  font-size: 18px;
+}
+
+.trust-item p {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.trust-item small {
+  font-size: 12px;
+  color: #666;
+}
+
+/* PREMIUM CARD */
+.checkout-card.premium {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  border: 1px solid rgba(255,255,255,0.4);
+  transition: 0.3s;
+}
+
+.checkout-card.premium:hover {
+  transform: translateY(-3px);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-link {
+  color: #2e7d32;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* FLOATING INPUT */
+.floating-group {
+  position: relative;
+  margin-top: 18px;
+}
+
+.floating-group input,
+.floating-group select {
+  width: 100%;
+  padding: 14px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background: transparent;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* FOCUS EFFECT */
+.floating-group input:focus,
+.floating-group select:focus {
+  border-color: #2e7d32;
+  box-shadow: 0 0 0 3px rgba(46,125,50,0.1);
+}
+
+/* LABEL */
+.floating-group label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  padding: 0 5px;
+  font-size: 13px;
+  color: #777;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+/* FLOAT ANIMATION */
+.floating-group input:focus + label,
+.floating-group input:valid + label,
+.floating-group select:focus + label {
+  top: -8px;
+  font-size: 11px;
+  color: #2e7d32;
+}
+
+/* GRID */
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+/* CHECKBOX */
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* FONT IMPROVEMENT */
+.checkout-page {
+  font-family: "Inter", "Poppins", sans-serif;
+}
+/* MOBILE */
+@media (max-width: 768px) {
+  .checkout-container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

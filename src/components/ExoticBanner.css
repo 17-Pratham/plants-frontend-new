@@ -1,0 +1,87 @@
+/* SECTION */
+.exotic-banner {
+  padding: 60px;
+  background: transparent;
+}
+
+/* CONTAINER */
+.exotic-container {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.exotic-img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  display: block;
+}
+
+/* OVERLAY */
+.exotic-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+
+  padding: 40px;
+
+  
+}
+
+/* CONTENT */
+.exotic-content {
+  max-width: 480px;
+  color: #fff;
+}
+
+/* HEADING */
+.exotic-content h2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+/* TEXT */
+.exotic-content p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.exotic-btn {
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.exotic-btn:hover {
+  background: #fff;
+  color: #1b5e20;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .exotic-img {
+    height: 250px;
+  }
+
+  .exotic-overlay {
+    padding: 20px;
+  }
+
+  .exotic-content h2 {
+    font-size: 24px;
+  }
+}

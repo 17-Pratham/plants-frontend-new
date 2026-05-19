@@ -1,0 +1,256 @@
+/* ================= TOP OFFER ================= */
+.top-offer-bar {
+  width: 100%;
+  height: 32px;
+  background: linear-gradient(90deg, #2e7d32, #66bb6a);
+  color: #fff;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+
+  transition: transform 0.3s ease;
+}
+
+.hide-offer {
+  transform: translateY(-100%);
+}
+
+.top-offer-bar .offer-wrapper {
+  max-width: 1300px;
+  width: 100%;
+  margin: auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.offer-left,
+.offer-center,
+.offer-right {
+  flex: 1;
+  font-size: 13px;
+}
+
+.offer-center {
+  text-align: center;
+  font-weight: 500;
+}
+
+.offer-right {
+  text-align: right;
+}
+
+.no-offer {
+  top: 0 !important;
+}
+
+/* ================= HEADER ================= */
+.header-wrapper {
+  position: absolute;
+  top: 32px;
+  width: 100%;
+  z-index: 999;
+
+  background: #ffffff;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+
+  transition: transform 0.4s ease, top 0.3s ease;
+}
+
+.header-hidden {
+  transform: translateY(-100%);
+}
+
+/* ================= NAVBAR ROW ================= */
+.navbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 50px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ================= LOGO ================= */
+.logo img {
+  height: 65px;
+  object-fit: contain;
+}
+
+/* ================= CENTER NAV ================= */
+.nav-center ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-center ul li {
+  position: relative;
+}
+
+/* NAV LINKS */
+.nav-center a,
+.nav-center span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #222;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+/* UNDERLINE HOVER */
+.nav-center a::after,
+.nav-center span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #2e7d32;
+  transition: 0.3s;
+  transform: translateX(-50%);
+}
+
+.nav-center a:hover::after,
+.nav-center span:hover::after {
+  width: 100%;
+}
+
+/* ================= ICONS ================= */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 18px;
+  color: #333;
+}
+
+.nav-icons i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-icons i:hover {
+  color: #2e7d32;
+  transform: translateY(-2px);
+}
+
+/* ================= OFFER BUTTON ================= */
+.offer-btn {
+  background: linear-gradient(135deg, #3a7d44, #7fbf7f);
+  color: #fff !important;
+  padding: 6px 16px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+/* ================= MEGA MENU ================= */
+.mega-menu {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 950px;
+
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(20px);
+
+  padding: 40px;
+  border-radius: 16px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.35s ease;
+}
+
+/* SHOW DROPDOWN */
+.mega:hover .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  top: 60px;
+}
+
+/* CATEGORY HEADINGS */
+.mega-menu h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 12px;
+}
+
+/* LINKS */
+.mega-menu a {
+  display: block;
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 8px;
+  transition: 0.25s;
+}
+
+.mega-menu a:hover {
+  color: #2e7d32;
+  transform: translateX(4px);
+}
+
+/* ================= REMOVE OLD SEARCH ================= */
+.search-box {
+  display: none !important;
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .navbar-row {
+    padding: 10px 20px;
+  }
+
+  .nav-center ul {
+    gap: 18px;
+  }
+
+  .mega-menu {
+    width: 95%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .top-offer-bar {
+    display: none;
+  }
+
+  .navbar-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-center ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-icons {
+    justify-content: center;
+  }
+}

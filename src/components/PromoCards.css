@@ -1,0 +1,129 @@
+/* SECTION SPACING (IMPORTANT) */
+.hs-section {
+  padding: 40px 60px;
+  background: transparent;
+}
+
+/* GRID EXACT LIKE SCREEN */
+.hs-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* CARD SIZE FIX */
+.hs-card {
+  position: relative;
+  height: 200px; /* 🔥 SCREEN MATCH */
+  border-radius: 12px;
+  overflow: hidden;
+  display: block;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* IMAGE */
+.hs-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* HOVER EFFECT */
+.hs-card:hover {
+  transform: translateY(-5px);
+}
+
+/* OVERLAY */
+.hs-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  /* backdrop-filter: blur(2px); */
+}
+
+/* TAG */
+.hs-tag {
+  font-size: 13px;
+  color: #6b8e23;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* TITLE */
+.hs-overlay h2 {
+  font-size: 28px; /* 🔥 SCREEN MATCH */
+  font-weight: 600;
+  color: #1b5e20;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* BUTTON */
+.hs-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* CIRCLE */
+.hs-btn .circle {
+  width: 30px;
+  height: 30px;
+  border: 2px solid #2e7d32;
+  border-radius: 50%;
+  position: relative;
+  transition: 0.3s;
+}
+
+.hs-btn .circle::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* HOVER */
+.hs-card:hover .circle {
+  background: #2e7d32;
+}
+
+.hs-card:hover .circle::after {
+  color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .hs-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hs-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hs-section {
+    padding: 20px;
+  }
+
+  .hs-overlay h2 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,131 @@
+.features {
+  padding: 55px 0;
+  text-align: center;
+}
+
+/* CONTAINER */
+.features-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ITEM */
+.feature-item {
+  flex: 1;
+  max-width: 300px;
+}
+
+/* 🔥 ICON (SOLID + PREMIUM) */
+.feature-icon {
+  margin-bottom: 22px;
+}
+
+.feature-icon svg {
+  width: 44px;
+  height: 44px;
+  color: #111;
+  opacity: 0.95;
+}
+
+/* 🔥 HEADING (LUXURY FEEL) */
+.feature-item h3 {
+  font-size: 19px;
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+  margin-bottom: 14px;
+
+  color: #0f172a;
+
+  text-transform: uppercase;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* TEXT */
+.feature-item p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+
+  max-width: 270px;
+  margin: 0 auto;
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* SUBTLE HOVER */
+.feature-item:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+}
+
+/* =========================
+   TABLET VIEW (<= 992px)
+========================= */
+@media (max-width: 992px) {
+  .features-wrapper {
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .feature-item {
+    flex: 1 1 45%;
+    max-width: 350px;
+  }
+
+  .feature-item p {
+    max-width: 100%;
+  }
+}
+
+/* =========================
+   MOBILE VIEW (<= 600px)
+========================= */
+@media (max-width: 600px) {
+
+  .features {
+    padding: 25px 10px;
+  }
+
+  /* 🔥 ROW ME LA */
+  .features-wrapper {
+    display: flex;
+    flex-direction: row;   /* ❌ column hata diya */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;             /* 🔥 gap kam */
+  }
+
+  /* 🔥 3 EQUAL ITEMS */
+  .feature-item {
+    flex: 1;
+    max-width: 33.33%;
+    padding: 5px;
+    text-align: center;
+  }
+
+  /* 🔥 ICON SMALL */
+  .feature-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* 🔥 TITLE SMALL */
+  .feature-item h3 {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-top: 6px;
+  }
+
+  /* 🔥 DESC OPTIONAL */
+  .feature-item p {
+    display: none;   /* 🔥 hide kar diya (clean UI) */
+  }
+}
