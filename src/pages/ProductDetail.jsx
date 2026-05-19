@@ -14,12 +14,12 @@ function ProductDetail() {
 
   useEffect(() => {
     axios
-      .get(`http://https://plants-backend-zis5.onrender.com/api/products/detail/${slug}/`)
+      .get(`https://plants-backend-zis5.onrender.com/api/products/detail/${slug}/`)
       .then((res) => {
         setProduct(res.data);
 
         return axios.get(
-          `http://https://plants-backend-zis5.onrender.com/api/products/category/${res.data.category.slug}/`,
+          `https://plants-backend-zis5.onrender.com/api/products/category/${res.data.category.slug}/`,
         );
       })
       .then((res) => {
@@ -49,7 +49,7 @@ function ProductDetail() {
             src={
               product.image?.startsWith("http")
                 ? product.image
-                : `http://https://plants-backend-zis5.onrender.com${product.image}`
+                : `https://plants-backend-zis5.onrender.com${product.image}`
             }
             alt={product.title}
           />
@@ -409,7 +409,7 @@ function ProductDetail() {
             >
               <div className="related-img">
                 <img
-                  src={`http://https://plants-backend-zis5.onrender.com${item.image}`}
+                  src={`https://plants-backend-zis5.onrender.com${item.image}`}
                   alt={item.title}
                 />
 

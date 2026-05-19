@@ -10,7 +10,7 @@ function ProductSection({ title, slug }) {
 
   useEffect(() => {
     axios
-      .get(`http://https://plants-backend-zis5.onrender.com/api/products/category/${slug}/`)
+      .get(`https://plants-backend-zis5.onrender.com/api/products/category/${slug}/`)
       .then((res) => {
         setProducts(res.data);
       })
@@ -34,7 +34,7 @@ function ProductSection({ title, slug }) {
               <img
                 src={
                   product.image
-                    ? `http://https://plants-backend-zis5.onrender.com${product.image}`
+                    ? `https://plants-backend-zis5.onrender.com${product.image}`
                     : "/placeholder.png"
                 }
                 alt={product.title}
@@ -80,7 +80,7 @@ function ProductSection({ title, slug }) {
                       : null,
                     image: product.image?.startsWith("http")
                       ? product.image
-                      : `http://https://plants-backend-zis5.onrender.com${product.image}`,
+                      : `https://plants-backend-zis5.onrender.com${product.image}`,
                     variant: product.tag || "",
                   });
 

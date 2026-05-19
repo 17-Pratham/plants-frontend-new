@@ -17,12 +17,12 @@ function PlantsPage() {
   useEffect(() => {
     if (category) {
       axios
-        .get(`http://https://plants-backend-zis5.onrender.com/api/products/category/${category}/`)
+        .get(`https://plants-backend-zis5.onrender.com/api/products/category/${category}/`)
         .then((res) => setProducts(res.data))
         .catch(console.log);
     } else if (parentCategory) {
       axios
-        .get(`http://https://plants-backend-zis5.onrender.com/api/products/by-parent/${parentCategory}/`)
+        .get(`https://plants-backend-zis5.onrender.com/api/products/by-parent/${parentCategory}/`)
         .then((res) => setProducts(res.data))
         .catch(console.log);
     }
@@ -74,7 +74,7 @@ function PlantsPage() {
                   product.image
                     ? product.image.startsWith("http")
                       ? product.image
-                      : `http://https://plants-backend-zis5.onrender.com${product.image}`
+                      : `https://plants-backend-zis5.onrender.com${product.image}`
                     : "/placeholder.png"
                 }
                 alt={product.title}
@@ -111,7 +111,7 @@ function PlantsPage() {
                       : null,
                     image: product.image?.startsWith("http")
                       ? product.image
-                      : `http://https://plants-backend-zis5.onrender.com${product.image}`,
+                      : `https://plants-backend-zis5.onrender.com${product.image}`,
                   });
 
                   setCartOpen(true);

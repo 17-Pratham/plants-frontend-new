@@ -22,7 +22,7 @@ function OffersPage() {
 
   useEffect(() => {
     axios
-      .get("http://https://plants-backend-zis5.onrender.com/api/products/")
+      .get("https://plants-backend-zis5.onrender.com/api/products/")
       .then((res) => {
         const discounted = res.data.filter((p) => p.has_discount === true);
         setProducts(discounted);
@@ -94,7 +94,7 @@ function OffersPage() {
                   product.image
                     ? product.image.startsWith("http")
                       ? product.image
-                      : `http://https://plants-backend-zis5.onrender.com${product.image}`
+                      : `https://plants-backend-zis5.onrender.com${product.image}`
                     : "/placeholder.png"
                 }
                 alt={product.title}
@@ -133,7 +133,7 @@ function OffersPage() {
                       : null,
                     image: product.image?.startsWith("http")
                       ? product.image
-                      : `http://https://plants-backend-zis5.onrender.com${product.image}`,
+                      : `https://plants-backend-zis5.onrender.com${product.image}`,
                   });
 
                   setCartOpen(true);

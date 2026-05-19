@@ -29,7 +29,7 @@ function BlogDetail() {
       try {
         // 🔥 1. BLOG DETAIL
         const blogRes = await axios.get(
-          `http://https://plants-backend-zis5.onrender.com/api/blogs/${slug}/`,
+          `https://plants-backend-zis5.onrender.com/api/blogs/${slug}/`,
         );
 
         const blogData = blogRes.data;
@@ -38,7 +38,7 @@ function BlogDetail() {
         // 🔥 2. RELATED BLOGS
         if (blogData.category) {
           const relatedRes = await axios.get(
-            `http://https://plants-backend-zis5.onrender.com/api/blogs/?category=${blogData.category}`,
+            `https://plants-backend-zis5.onrender.com/api/blogs/?category=${blogData.category}`,
           );
 
           const filtered = relatedRes.data.filter(
@@ -75,7 +75,7 @@ function BlogDetail() {
       {/* 🔥 HERO SECTION (UNCHANGED) */}
       <div className="bd-hero-section">
         <div className="bd-hero-image">
-          <img src={`http://https://plants-backend-zis5.onrender.com${blog.image}`} alt={blog.title} />
+          <img src={`https://plants-backend-zis5.onrender.com${blog.image}`} alt={blog.title} />
         </div>
 
         <div className="bd-hero-content">
@@ -136,7 +136,7 @@ function BlogDetail() {
                 className="bd-related-card"
               >
                 <img
-                  src={`http://https://plants-backend-zis5.onrender.com${item.image}`}
+                  src={`https://plants-backend-zis5.onrender.com${item.image}`}
                   alt={item.title}
                 />
 

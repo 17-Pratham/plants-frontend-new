@@ -8,10 +8,10 @@ function BlogSection({ limit, category = "" }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    let url = "http://https://plants-backend-zis5.onrender.com/api/blogs/";
+    let url = "https://plants-backend-zis5.onrender.com/api/blogs/";
 
     if (category && category !== "") {
-      url = `http://https://plants-backend-zis5.onrender.com/api/blogs/?category=${category}`;
+      url = `https://plants-backend-zis5.onrender.com/api/blogs/?category=${category}`;
     }
 
     axios
@@ -64,7 +64,7 @@ function BlogSection({ limit, category = "" }) {
                 <img
                   src={
                     blog.image
-                      ? `http://https://plants-backend-zis5.onrender.com${blog.image}`
+                      ? `https://plants-backend-zis5.onrender.com${blog.image}`
                       : "/images/fallback.jpg"
                   }
                   alt={blog.title}

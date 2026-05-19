@@ -8,7 +8,7 @@ function CartItem({ item, removeFromCart, updateQty }) {
         src={
           item.image?.startsWith("http")
             ? item.image
-            : `http://https://plants-backend-zis5.onrender.com${item.image}`
+            : `https://plants-backend-zis5.onrender.com${item.image}`
         }
         alt={item.title}
       />
