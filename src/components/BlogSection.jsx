@@ -48,6 +48,7 @@ function BlogSection({ limit, category = "" }) {
           grow your green paradise.
         </p>
       </div>
+      
 
       {/* 🔥 BLOG GRID */}
       <div className="blog-container">
@@ -106,6 +107,7 @@ function BlogSection({ limit, category = "" }) {
         </div>
       )}
     </section>
+  
   );
 }
 
